@@ -1,3 +1,5 @@
+![Hanuma Makoto (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Hanuma Makoto (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
